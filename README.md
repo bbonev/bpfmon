@@ -49,6 +49,15 @@ Use the following commands (note that `-y` disables confirmation prompts):
     sudo yum install bpfmon -y
 </details>
 
+<details>
+  <summary>openSUSE</summary>
+&nbsp;  
+
+Use the following command (note that `-y` disables confirmation prompts):
+  
+    sudo zypper install -y bpfmon
+</details>
+
 ## How to build from source
 Please note that the installation and the usage of this program require root access.
 **bpfmon** requires the [**yascreen** library](https://github.com/bbonev/yascreen)
@@ -94,6 +103,23 @@ Use the following commands (note that `-y` disables confirmation prompts):
 Use the following commands (note that `-y` disables confirmation prompts):
 
     sudo yum install git gcc make pkgconfig -y
+    git clone https://github.com/bbonev/yascreen
+    cd yascreen
+    make -j
+    sudo make install
+    cd ..
+    git clone https://github.com/bbonev/bpfmon
+    cd bpfmon
+    make -j
+</details>
+
+<details>
+<summary>SLES/openSUSE</summary>
+&nbsp;  
+
+Use the following commands (note that `-y` disables confirmation prompts):
+
+    sudo zypper install -y git gcc make pkgconf-pkg-config
     git clone https://github.com/bbonev/yascreen
     cd yascreen
     make -j
